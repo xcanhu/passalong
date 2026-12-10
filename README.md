@@ -6,6 +6,12 @@ English · [简体中文](README.zh-CN.md)
 
 PassAlong brings selected messages from WeCom, Feishu/Lark, DingTalk or Slack into your coding agent on Windows. In Codex, the original text opens in the project's draft. A screenshot selected with the message in WeCom appears as an attachment.
 
+![PassAlong history showing a synthetic WeCom message, its captured image and the destination project](docs/images/history-en.png)
+
+*History view with fictional messages and a generated image. In everyday use, you can hand off directly from the chat window.*
+
+## From a chat message to a Codex draft
+
 ![Illustrated Codex draft containing the Atlas Analytics request and a thumbnail of the selected chart](docs/images/codex-draft-en.png)
 
 ## What appears in Codex
@@ -41,8 +47,6 @@ Prefer the keyboard? Choose **Quick handoff → Shortcut → Keyboard shortcut**
 **Choose your handoff.** Use **Open agent directly** for your usual project, **Choose at cursor** to pick one when you press the shortcut, or **Save only** to collect a message for later. CLI agents can start work immediately. Automatic CLI launch is off by default. Picking a CLI project in the cursor menu explicitly launches it.
 
 **Keep your own wording.** The default prompt is empty. Set one under **Settings → Default prompt**, or use **Add prompt** in History for a single message. History also lets you search, copy a draft and retry a handoff.
-
-![PassAlong history showing the fictional chart request, captured image and destination project](docs/images/history-en.png)
 
 ## Images and local data
 
