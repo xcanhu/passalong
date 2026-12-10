@@ -12,7 +12,7 @@
 
 ## 在 Windows 上开始使用
 
-1. 打开 [GitHub Actions](https://github.com/xcanhu/passalong/actions)，进入最近一次成功的 **Windows tests** 运行，在 **Artifacts** 下下载 **PassAlong-windows-x64**。解压 ZIP，双击 `PassAlong.exe`。桌面界面依赖 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
+1. 在 [Windows 预览版](https://github.com/xcanhu/passalong/releases/tag/v0.1.0-preview.1)下载 `PassAlong-windows-x64.zip`，解压后双击 `PassAlong.exe`。桌面界面依赖 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
 2. 进入 **项目 → 添加项目**，选择本地代码目录和已安装的智能体。第一个项目会成为默认项目。如果企业微信和 Slack 分别用于两个项目，可在 **快捷交办 → 消息来源与项目** 中指定。
 3. 保存设置并关闭窗口。在已启用的聊天客户端里选中消息，把鼠标留在该窗口，**按下并松开鼠标滚轮**。在 Codex 草稿里看一眼文字和图片，按需补充说明，再发送。
 

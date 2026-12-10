@@ -12,7 +12,7 @@ PassAlong is a Windows tray app for developers who get requests in WeCom, Feishu
 
 ## Get started on Windows
 
-1. In [GitHub Actions](https://github.com/xcanhu/passalong/actions), open the latest successful **Windows tests** run. Under **Artifacts**, download **PassAlong-windows-x64**. Extract the ZIP and launch `PassAlong.exe`. The desktop interface uses the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+1. Download `PassAlong-windows-x64.zip` from the [Windows preview release](https://github.com/xcanhu/passalong/releases/tag/v0.1.0-preview.1). Extract the ZIP and launch `PassAlong.exe`. The desktop interface uses the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 2. Under **Projects → Add project**, choose a local code folder and select your installed agent. The first project becomes the default. To route Slack to one project and WeCom to another, assign them under **Quick handoff → Chat apps and projects**.
 3. Save your changes and close the settings window. In an enabled desktop chat app, select a message, leave the pointer over that window and **press and release the mouse wheel**. In Codex, review the text and thumbnails, add your own instructions if needed, then send.
 
