@@ -2,9 +2,9 @@
 
 English · [简体中文](README.zh-CN.md)
 
-**Select a chat message. Press a shortcut. Review it in Codex.**
+**Select a message in a DM or group chat. A middle-click or keyboard shortcut puts the original text directly into the Codex composer for the right project.**
 
-PassAlong brings selected messages from WeCom, Feishu/Lark, DingTalk or Slack into your coding agent on Windows. In Codex, the original text opens in the project's draft. A screenshot selected with the message in WeCom appears as an attachment.
+PassAlong runs in the Windows system tray and connects WeCom, Feishu/Lark, DingTalk and Slack to your coding agent. In WeCom, select a screenshot along with the message to attach it to your Codex draft.
 
 ![PassAlong history showing a synthetic WeCom message, its captured image and the destination project](docs/images/history-en.png)
 
