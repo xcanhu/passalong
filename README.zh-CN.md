@@ -20,7 +20,7 @@
 
 ## 在 Windows 上开始使用
 
-1. 在 [Windows 预览版](https://github.com/xcanhu/passalong/releases/tag/v0.1.0-preview.1)下载 `PassAlong-windows-x64.zip`，解压后双击 `PassAlong.exe`。桌面界面依赖 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
+1. 在 [Windows 预览版](https://github.com/xcanhu/passalong/releases/tag/v0.1.0-preview.2)下载 `PassAlong-windows-x64.zip`，解压后双击 `PassAlong.exe`。桌面界面依赖 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。
 2. 进入 **项目 → 添加项目**，选择本地代码目录和已安装的智能体。第一个项目会成为默认项目。如果企业微信和 Slack 分别用于两个项目，可在 **快捷交办 → 消息来源与项目** 中指定。
 3. 保存设置并关闭窗口。在已启用的聊天客户端里选中消息，把鼠标留在该窗口，**按下并松开鼠标滚轮**。在 Codex 草稿里看一眼文字和图片，按需补充说明，再发送。
 
@@ -65,14 +65,14 @@ py -3.11 -m venv .venv
 
 想先看看界面，可以运行 `.\.venv\Scripts\python.exe -m passalong --demo`。演示模式使用临时目录和虚构消息，并跳过全局快捷键注册。点击交办或测试智能体仍会打开本机应用。
 
-运行以下命令会执行测试并生成 `dist\PassAlong.exe`。
+运行以下命令会执行测试并生成 `dist\PassAlong-windows-x64.zip`，其中包含可执行文件和许可声明。
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe -m pip install pyinstaller==6.19.0
+.\.venv\Scripts\python.exe -m pip install -r requirements-build-windows.txt
 .\build_windows.ps1
 ```
 
 如果快捷键没有响应，先退出托盘程序，再运行 `.\.venv\Scripts\python.exe -m passalong --diagnose`。企业微信与派活记录器同时运行时，可用 **Shift + 中键** 交办，松开 Shift 后完成复制。提交问题时，请附 Windows 版本、聊天客户端版本、所用快捷键和可复现问题的虚构消息。
 
-[MIT 许可证](LICENSE)
+PassAlong 采用 [MIT 许可证](LICENSE)。Windows 下载包中的 `LICENSE.txt` 是项目许可证，`THIRD_PARTY_NOTICES.txt` 收录了随包组件的许可证和版权声明。

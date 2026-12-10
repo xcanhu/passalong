@@ -20,7 +20,7 @@ Select a message in WeCom, Feishu, DingTalk or Slack. Middle-click or use a cust
 
 ## Get started on Windows
 
-1. Download `PassAlong-windows-x64.zip` from the [Windows preview release](https://github.com/xcanhu/passalong/releases/tag/v0.1.0-preview.1). Extract the ZIP and launch `PassAlong.exe`. The desktop interface uses the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+1. Download `PassAlong-windows-x64.zip` from the [Windows preview release](https://github.com/xcanhu/passalong/releases/tag/v0.1.0-preview.2). Extract the ZIP and launch `PassAlong.exe`. The desktop interface uses the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 2. Under **Projects → Add project**, choose a local code folder and select your installed agent. The first project becomes the default. To route Slack to one project and WeCom to another, assign them under **Quick handoff → Chat apps and projects**.
 3. Save your changes and close the settings window. In an enabled desktop chat app, select a message, leave the pointer over that window and **press and release the mouse wheel**. In Codex, review the text and thumbnails, add your own instructions if needed, then send.
 
@@ -65,14 +65,14 @@ py -3.11 -m venv .venv
 
 Explore the interface with fictional records using `.\.venv\Scripts\python.exe -m passalong --demo`. Demo mode uses temporary storage and skips global shortcuts. Handoff and agent-test buttons can still open your installed agent.
 
-The following commands run the tests and build `dist\PassAlong.exe`.
+The following commands run the tests and build `dist\PassAlong-windows-x64.zip` with the executable and its licenses.
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe -m pip install pyinstaller==6.19.0
+.\.venv\Scripts\python.exe -m pip install -r requirements-build-windows.txt
 .\build_windows.ps1
 ```
 
 If a shortcut does not fire, run `.\.venv\Scripts\python.exe -m passalong --diagnose` with the tray app closed. For a bug report, include the Windows and chat app versions, your shortcut and a fictional message that reproduces the issue.
 
-[MIT License](LICENSE)
+PassAlong uses the [MIT License](LICENSE). The Windows ZIP includes the project license in `LICENSE.txt` and the bundled components' licenses and copyright notices in `THIRD_PARTY_NOTICES.txt`.
