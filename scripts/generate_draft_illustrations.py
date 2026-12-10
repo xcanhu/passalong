@@ -9,8 +9,11 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 SCALE = 2
 WIDTH, HEIGHT = 1440, 540
-INK, MUTED, LINE = "#192224", "#576662", "#d7dfdb"
-PAPER, GREEN = "#f3f6f2", "#176347"
+# Match the app's typography, sidebar, primary button and selected message colors.
+INK, MUTED, LINE = "#1a2031", "#636d80", "#e7eaf1"
+PAPER, SOFT = "#f6f7fb", "#f6f8fc"
+ACCENT, WASH = "#405ce5", "#eef2ff"
+SELECTION, SELECTED_INK = "#dbe3ff", "#273a9a"
 
 LABELS = {
     "en": ("WeCom", "Selected message", "Robin", "Middle click", "Unsent draft",
@@ -60,8 +63,8 @@ def draw_example(locale, chart, output):
             yy = y + i * 33
             if highlighted:
                 width = draw.textlength(row, font=face) / SCALE
-                box((x - 2, yy - 14, x + width + 2, yy + 16), "#d4e7ff", 2)
-            label(x, yy, row, 23)
+                box((x - 2, yy - 14, x + width + 2, yy + 16), SELECTION, 2)
+            label(x, yy, row, 23, SELECTED_INK if highlighted else INK)
 
     def thumbnail(x, y, w, h):
         tile = ImageOps.fit(chart, (w * SCALE, h * SCALE), method=Image.Resampling.LANCZOS)
@@ -78,35 +81,35 @@ def draw_example(locale, chart, output):
     line((31, 117, 611, 117), LINE, 1)
     line((756, 117, 1409, 117), LINE, 1)
 
-    box((56, 148, 96, 188), "#e4eee3", 11)
-    label(76, 167, sender[0], 20, GREEN, True, "mm")
+    box((56, 148, 96, 188), WASH, 11)
+    label(76, 167, sender[0], 20, ACCENT, True, "mm")
     label(111, 165, sender, 20, bold=True)
     label(193, 166, "10:24", 17, MUTED)
-    box((108, 194, 586, 448), "#f4f6f6", 16)
+    box((108, 194, 586, 448), SOFT, 16)
     body(128, 223, 429, True)
     thumbnail(128, 326, 250, 101)
 
     # Mouse wheel and direction of the shortcut.
-    line((622, 260, 741, 260), "#879a90")
-    line((732, 253, 741, 260, 732, 267), "#879a90")
-    box((652, 232, 708, 288), GREEN, 28)
+    line((622, 260, 741, 260), ACCENT)
+    line((732, 253, 741, 260, 732, 267), ACCENT)
+    box((652, 232, 708, 288), ACCENT, 28)
     draw.rounded_rectangle(points((671, 243, 689, 275)), radius=9*SCALE, outline="white", width=2*SCALE)
-    box((678, 247, 682, 257), "#bcefcf", 2)
-    label(681, 312, gesture, 16, GREEN, True, "mm")
+    box((678, 247, 682, 257), "white", 2)
+    label(681, 312, gesture, 16, ACCENT, True, "mm")
 
     # Project context and an editable Codex composer with attachment and send control.
-    box((782, 140, 1382, 186), "#f4f4f3", 12)
+    box((782, 140, 1382, 186), "#f0f3f8", 12)
     line((803, 155, 819, 155, 819, 166, 803, 166, 803, 155), MUTED)
     line((808, 170, 815, 170), MUTED)
     label(829, 162, local, 16)
     line((938, 154, 944, 154, 947, 157, 956, 157, 956, 168, 938, 168, 938, 154), MUTED)
     label(967, 162, "Atlas Analytics", 17)
-    box((781, 177, 1383, 453), "#ffffff", 19, "#cdd5d1")
+    box((781, 177, 1383, 453), "#ffffff", 19, "#dce1ea")
     thumbnail(805, 198, 182, 74)
     body(805, 307, 541, False)
     line((807, 420, 824, 420), MUTED)
     line((815, 412, 815, 429), MUTED)
-    box((1322, 400, 1364, 442), "#285fc1", 21)
+    box((1322, 400, 1364, 442), ACCENT, 21)
     line((1343, 430, 1343, 413), "white")
     line((1336, 420, 1343, 413, 1350, 420), "white")
     label(1408, 510, caption, 15, MUTED, anchor="rm")
