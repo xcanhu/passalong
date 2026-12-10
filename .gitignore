@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite3*
+*.log
+drafts/
+attachments/
+/build/
+/dist/
+.env
+.env.*
+!.env.example
