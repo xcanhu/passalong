@@ -8,7 +8,11 @@ PassAlong brings selected messages from WeCom, Feishu/Lark, DingTalk or Slack in
 
 ![Illustrated Codex draft containing the Atlas Analytics request and a thumbnail of the selected chart](docs/images/codex-draft-en.png)
 
-*Illustration using a fictional request and a generated chart. You can edit the text or remove the image before sending.*
+## What appears in Codex
+
+![Close-up of the Codex input box with the selected chart attached above the original request](docs/images/codex-composer-en.png)
+
+*Both illustrations use a fictional request and a generated chart. The text is editable and the image is attached. Press Send when you're ready.*
 
 ## Get started on Windows
 
@@ -18,14 +22,9 @@ PassAlong brings selected messages from WeCom, Feishu/Lark, DingTalk or Slack in
 
 Prefer the keyboard? Choose **Quick handoff → Shortcut → Keyboard shortcut**. The default key combination is `Ctrl+Alt+J`. Double-click the tray icon to reopen settings. The interface follows the Windows display language, with an override under **Settings → Language**.
 
-<details>
-<summary>See the shortcut settings and capture history</summary>
+### Shortcut and project settings
 
 ![Shortcut settings and project routing for four chat clients in the English interface](docs/images/setup-en.png)
-
-![PassAlong history with a fictional WeCom message, its chart and the destination project](docs/images/history-en.png)
-
-</details>
 
 ## Supported apps
 
@@ -42,6 +41,8 @@ Prefer the keyboard? Choose **Quick handoff → Shortcut → Keyboard shortcut**
 **Choose your handoff.** Use **Open agent directly** for your usual project, **Choose at cursor** to pick one when you press the shortcut, or **Save only** to collect a message for later. CLI agents can start work immediately. Automatic CLI launch is off by default. Picking a CLI project in the cursor menu explicitly launches it.
 
 **Keep your own wording.** The default prompt is empty. Set one under **Settings → Default prompt**, or use **Add prompt** in History for a single message. History also lets you search, copy a draft and retry a handoff.
+
+![PassAlong history showing the fictional chart request, captured image and destination project](docs/images/history-en.png)
 
 ## Images and local data
 
