@@ -4,11 +4,11 @@ English · [简体中文](README.zh-CN.md)
 
 **Select a chat message. Press a shortcut. Review it in Codex.**
 
-PassAlong is a Windows tray app for developers who get requests in WeCom, Feishu/Lark, DingTalk or Slack. Pick a project folder and its coding agent once. The next time a teammate asks for a change, select their words in chat and click the mouse wheel. Codex opens a draft in that project with the original text ready to edit. If the selection includes a screenshot from WeCom, it appears as an image attachment.
+PassAlong brings selected messages from WeCom, Feishu/Lark, DingTalk or Slack into your coding agent on Windows. In Codex, the original text opens in the project's draft. A screenshot selected with the message in WeCom appears as an attachment.
 
-![PassAlong history showing a synthetic WeCom message, its captured image and the destination project](docs/images/history-en.png)
+![Illustrated Codex draft containing the Atlas Analytics request and a thumbnail of the selected chart](docs/images/codex-draft-en.png)
 
-*History view with fictional messages and a generated image. In everyday use, you can hand off directly from the chat window.*
+*Illustration using a fictional request and a generated chart. You can edit the text or remove the image before sending.*
 
 ## Get started on Windows
 
@@ -19,9 +19,11 @@ PassAlong is a Windows tray app for developers who get requests in WeCom, Feishu
 Prefer the keyboard? Choose **Quick handoff → Shortcut → Keyboard shortcut**. The default key combination is `Ctrl+Alt+J`. Double-click the tray icon to reopen settings. The interface follows the Windows display language, with an override under **Settings → Language**.
 
 <details>
-<summary>See the shortcut and project settings</summary>
+<summary>See the shortcut settings and capture history</summary>
 
 ![Shortcut settings and project routing for four chat clients in the English interface](docs/images/setup-en.png)
+
+![PassAlong history with a fictional WeCom message, its chart and the destination project](docs/images/history-en.png)
 
 </details>
 
